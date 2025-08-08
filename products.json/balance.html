@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NERo | Balans</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">NERo</div>
+            <nav class="categories">
+                <a href="index.html" class="category-btn">Ana Səhifə</a>
+            </nav>
+            <div class="user-actions">
+                <a href="balance.html" class="balance">Balans: <span id="balance-amount">100000</span>₼</a>
+                <a href="cart.html" class="cart-btn">🛒 <span id="cart-count">0</span></a>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <div class="balance-container">
+                <h1>Balansınız: <span id="currentBalance">100000</span> AZN</h1>
+                <div id="paymentResult" class="payment-result">
+                    <!-- Ödəniş nəticəsi burada göstəriləcək -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+    <script src="balance.js"></script>
+</body>
+</html>
